@@ -1,4 +1,4 @@
-Welcome to the QuizApp wiki!
+Welcome to the TEST TIME wiki!
 
 APK приложения доступен по ссылке [DOWNLOAD](https://yadi.sk/d/fhYjBBDIGJXCZQ)
 
